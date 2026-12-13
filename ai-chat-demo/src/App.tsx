@@ -50,7 +50,7 @@ const App: React.FC = () => {
   const [errorMsg, setErrorMsg] = useState('')
 
   //存取消函数的引用
-  const cancelRef = useRef<() => void | null>(null)
+  const cancelRef = useRef<(() => void) | null>(null)
 
   // 是否正在生成中，控制按钮显示
   const [isGenerating, setIsGenerating] = useState(false)
